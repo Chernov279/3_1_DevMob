@@ -18,11 +18,16 @@ class StartingActivity : AppCompatActivity() {
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom)
             insets
         }
-//        val enterButton = findViewById<LinearLayout>(R.id.start_enter_button)
-//        enterButton.setOnClickListener{
-//            intent = Intent(this, AuthActivity::class.java)
-//            startActivity(intent)
-//        }
+        val nextButton = findViewById<LinearLayout>(R.id.start_enter_button)
+        nextButton.setOnClickListener {
+            val intent = Intent(this, Onboarding1Activity::class.java)
+            startActivity(intent)
+        }
+        val nextButton2 = findViewById<LinearLayout>(R.id.registration)
+        nextButton.setOnClickListener {
+            val intent = Intent(this, SignUp1Activity::class.java)
+            startActivity(intent)
+        }
 
     }
 }

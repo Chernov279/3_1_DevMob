@@ -1,0 +1,301 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/signup3"
+    tools:context=".SignUp3Activity">
+
+    <LinearLayout
+        android:layout_width="342dp"
+        android:layout_height="678dp"
+        android:layout_marginTop="16dp"
+        android:orientation="vertical"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="30dp"
+            android:orientation="horizontal"
+            >
+            <ImageView
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@drawable/ic_chevron_left"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                android:layout_gravity="start|center">
+            </ImageView>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:fontFamily="@font/montserrat_semibold"
+                android:gravity="center"
+                android:lineHeight="32dp"
+                android:text="Создать аккаунт"
+                android:textColor="#1A1A1A"
+                android:textSize="20sp" />
+
+        </LinearLayout>
+        <Space
+            android:layout_height="32dp"
+            android:layout_width="match_parent"
+            />
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="616dp"
+            android:orientation="vertical">
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="208dp"
+                android:orientation="vertical">
+                <ImageView
+                    android:layout_width="128dp"
+                    android:layout_height="128dp"
+                    android:layout_gravity="center_horizontal"
+                    android:src="@drawable/ic_frame_17782_1">
+                </ImageView>
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:layout_weight="1"
+                    android:text="Добавление фотографии поможет владельцам и арендаторам узнать друг друга, когда они будут забирать машину"
+                    android:textSize="13sp"
+                    android:fontFamily="@font/montserrat"
+                    android:textColor="#1A1A1A"
+                    android:gravity="bottom">
+
+                </TextView>
+            </LinearLayout>
+            <Space
+    android:layout_width="match_parent"
+    android:layout_height="16dp">
+
+</Space>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="68dp"
+                android:orientation="vertical"
+                >
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="20dp"
+                    android:fontFamily="@font/montserrat"
+                    android:gravity="start"
+                    android:text="Номер водительского удостоверения"
+                    android:textColor="#404040"
+                    android:textSize="14sp"
+                    android:lineHeight="20dp"
+                    />
+                <Space
+                    android:layout_height="4dp"
+                    android:layout_width="match_parent"
+                    />
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="44dp"
+                    android:orientation="vertical"
+                    android:background="@drawable/sh_registration_1"
+                    >
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:fontFamily="@font/montserrat"
+                        android:gravity="start|center"
+                        android:lineHeight="24dp"
+                        android:text="0000000000"
+                        android:textColor="#667085"
+                        android:textSize="14sp"
+                        android:paddingStart="14dp"
+                        />
+
+                </LinearLayout>
+            </LinearLayout>
+            <Space
+                android:layout_width="match_parent"
+                android:layout_height="16dp">
+
+            </Space>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="68dp"
+                android:orientation="vertical"
+                >
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="20dp"
+                    android:fontFamily="@font/montserrat"
+                    android:gravity="start"
+                    android:text="Дата выдачи"
+                    android:textColor="#404040"
+                    android:textSize="14sp"
+                    android:lineHeight="20dp"
+                    />
+                <Space
+                    android:layout_height="4dp"
+                    android:layout_width="match_parent"
+                    />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="@drawable/sh_registration_1"
+                    android:orientation="horizontal">
+
+                    <ImageView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:src="@drawable/ic_calendar_days_1"
+                        android:layout_gravity="center_vertical"
+                        android:paddingStart="14dp">
+
+                    </ImageView>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="match_parent"
+                        android:fontFamily="@font/montserrat"
+                        android:gravity="start|center"
+                        android:lineHeight="24dp"
+                        android:paddingStart="8dp"
+                        android:text="DD/MM/YYYY"
+                        android:textColor="#667085"
+                        android:textSize="14sp" />
+                </LinearLayout>
+            </LinearLayout>
+            <Space
+                android:layout_width="match_parent"
+                android:layout_height="16dp">
+
+            </Space>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="74dp"
+                android:orientation="vertical"
+                >
+
+                <TextView
+                    android:layout_width="344dp"
+                    android:layout_height="20dp"
+                    android:fontFamily="@font/montserrat"
+                    android:gravity="start"
+                    android:lineHeight="20dp"
+                    android:text="Загрузите фото водительского удостоверения"
+                    android:textColor="#404040"
+                    android:textSize="14sp" />
+                <Space
+                    android:layout_height="4dp"
+                    android:layout_width="match_parent"
+                    />
+
+                <LinearLayout
+                    android:layout_width="177dp"
+                    android:layout_height="50dp"
+                    android:orientation="horizontal">
+
+                    <ImageView
+                        android:layout_width="50dp"
+                        android:layout_height="50dp"
+                        android:src="@drawable/ic_upload_1"
+                        android:layout_gravity="center_vertical"
+                        >
+
+                    </ImageView>
+
+                    <TextView
+                        android:layout_width="111dp"
+                        android:layout_height="50dp"
+                        android:layout_weight="1"
+                        android:fontFamily="@font/montserrat"
+                        android:gravity="end|center"
+                        android:lineHeight="24dp"
+                        android:paddingStart="8dp"
+                        android:text="Загрузить фото"
+                        android:textColor="#667085"
+                        android:textSize="14sp" />
+                </LinearLayout>
+            </LinearLayout>
+            <Space
+                android:layout_width="match_parent"
+                android:layout_height="16dp">
+
+            </Space>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="74dp"
+                android:orientation="vertical"
+                >
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="20dp"
+                    android:fontFamily="@font/montserrat"
+                    android:gravity="start"
+                    android:lineHeight="20dp"
+                    android:text="Загрузите фото паспорта"
+                    android:textColor="#404040"
+                    android:textSize="14sp" />
+                <Space
+                    android:layout_height="4dp"
+                    android:layout_width="match_parent"
+                    />
+
+                <LinearLayout
+                    android:layout_width="177dp"
+                    android:layout_height="50dp"
+                    android:orientation="horizontal">
+
+                    <ImageView
+                        android:layout_width="50dp"
+                        android:layout_height="50dp"
+                        android:src="@drawable/ic_upload_1"
+                        android:layout_gravity="center_vertical"
+                        >
+
+                    </ImageView>
+
+                    <TextView
+                        android:layout_width="111dp"
+                        android:layout_height="50dp"
+                        android:layout_weight="1"
+                        android:fontFamily="@font/montserrat"
+                        android:gravity="end|center"
+                        android:lineHeight="24dp"
+                        android:paddingStart="8dp"
+                        android:text="Загрузить фото"
+                        android:textColor="#667085"
+                        android:textSize="14sp" />
+                </LinearLayout>
+            </LinearLayout>
+
+        </LinearLayout>
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/start_enter_button"
+        android:layout_width="342dp"
+        android:layout_height="50dp"
+        android:layout_marginBottom="32dp"
+        android:background="@drawable/sh_enter_button_1"
+        android:gravity="center"
+        android:orientation="vertical"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="24dp"
+            android:layout_gravity="center"
+            android:fontFamily="@font/montserrat_medium"
+            android:text="Далее"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,347 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/signup2"
+    tools:context=".SignUp2Activity">
+
+    <LinearLayout
+        android:layout_width="342dp"
+        android:layout_height="446dp"
+        android:layout_marginTop="16dp"
+        android:orientation="vertical"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="30dp"
+            android:orientation="horizontal"
+            >
+            <ImageView
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@drawable/ic_chevron_left"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                android:layout_gravity="start|center">
+            </ImageView>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:fontFamily="@font/montserrat_semibold"
+                android:gravity="center"
+                android:lineHeight="32dp"
+                android:text="Создать аккаунт"
+                android:textColor="#1A1A1A"
+                android:textSize="20sp" />
+
+        </LinearLayout>
+        <Space
+            android:layout_height="32dp"
+            android:layout_width="match_parent"
+            />
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="384dp"
+            android:orientation="vertical">
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="68dp"
+                android:orientation="vertical"
+                >
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="20dp"
+                    android:fontFamily="@font/montserrat"
+                    android:gravity="start"
+                    android:text="Фамилия"
+                    android:textColor="#404040"
+                    android:textSize="14sp"
+                    android:lineHeight="20dp"
+                    />
+                <Space
+                    android:layout_height="4dp"
+                    android:layout_width="match_parent"
+                    />
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="44dp"
+                    android:orientation="vertical"
+                    android:background="@drawable/sh_registration_1"
+                    >
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:fontFamily="@font/montserrat"
+                        android:gravity="start|center"
+                        android:lineHeight="24dp"
+                        android:text="Введите фамилию"
+                        android:textColor="#667085"
+                        android:textSize="14sp"
+                        android:paddingStart="14dp"
+                        />
+
+                </LinearLayout>
+            </LinearLayout>
+            <Space
+                android:layout_height="16dp"
+                android:layout_width="match_parent"
+                />
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="68dp"
+                android:orientation="vertical"
+                >
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="20dp"
+                    android:fontFamily="@font/montserrat"
+                    android:gravity="start"
+                    android:text="Имя"
+                    android:textColor="#404040"
+                    android:textSize="14sp"
+                    android:lineHeight="20dp"
+                    />
+                <Space
+                    android:layout_height="4dp"
+                    android:layout_width="match_parent"
+                    />
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="44dp"
+                    android:orientation="horizontal"
+                    android:background="@drawable/sh_registration_1"
+                    >
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="match_parent"
+                        android:fontFamily="@font/montserrat"
+                        android:gravity="start|center"
+                        android:lineHeight="24dp"
+                        android:text="Введите имя"
+                        android:textColor="#667085"
+                        android:textSize="14sp"
+                        android:paddingStart="14dp"
+                        />
+                </LinearLayout>
+            </LinearLayout>
+            <Space
+                android:layout_height="16dp"
+                android:layout_width="match_parent"
+                />
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="68dp"
+                android:orientation="vertical"
+                >
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="20dp"
+                    android:fontFamily="@font/montserrat"
+                    android:gravity="start"
+                    android:text="Отчество"
+                    android:textColor="#404040"
+                    android:textSize="14sp"
+                    android:lineHeight="20dp"
+                    />
+                <Space
+                    android:layout_height="4dp"
+                    android:layout_width="match_parent"
+                    />
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="44dp"
+                    android:orientation="horizontal"
+                    android:background="@drawable/sh_registration_1"
+                    >
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="match_parent"
+                        android:fontFamily="@font/montserrat"
+                        android:gravity="start|center"
+                        android:lineHeight="24dp"
+                        android:text="Введите отчество"
+                        android:textColor="#667085"
+                        android:textSize="14sp"
+                        android:paddingStart="14dp"
+                        />
+                </LinearLayout>
+
+            </LinearLayout>
+            <Space
+                android:layout_width="match_parent"
+                android:layout_height="16dp">
+
+            </Space>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="68dp"
+                android:orientation="vertical"
+                >
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="20dp"
+                    android:fontFamily="@font/montserrat"
+                    android:gravity="start"
+                    android:text="Дата рождения"
+                    android:textColor="#404040"
+                    android:textSize="14sp"
+                    android:lineHeight="20dp"
+                    />
+                <Space
+                    android:layout_height="4dp"
+                    android:layout_width="match_parent"
+                    />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="@drawable/sh_registration_1"
+                    android:orientation="horizontal">
+
+                    <ImageView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:src="@drawable/ic_calendar_days_1"
+                        android:layout_gravity="center_vertical"
+                        android:paddingStart="14dp">
+
+                    </ImageView>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="match_parent"
+                        android:fontFamily="@font/montserrat"
+                        android:gravity="start|center"
+                        android:lineHeight="24dp"
+                        android:paddingStart="8dp"
+                        android:text="DD/MM/YYYY"
+                        android:textColor="#667085"
+                        android:textSize="14sp" />
+                </LinearLayout>
+            </LinearLayout>
+            <Space
+                android:layout_width="match_parent"
+                android:layout_height="16dp">
+
+            </Space>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:orientation="vertical"
+                >
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="20dp"
+                    android:fontFamily="@font/montserrat"
+                    android:gravity="start"
+                    android:text="Пол"
+                    android:textColor="#404040"
+                    android:textSize="14sp"
+                    android:lineHeight="20dp"
+                    />
+                <Space
+                    android:layout_height="4dp"
+                    android:layout_width="match_parent"
+                    />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="horizontal"
+                    android:gravity="start">
+                    <LinearLayout
+                        android:layout_width="95dp"
+                        android:layout_height="match_parent"
+                        android:orientation="horizontal"
+                        android:gravity="start">
+
+                        <ImageView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:src="@drawable/ic_checkbox_base_1"
+                            android:layout_gravity="center_vertical">
+
+                        </ImageView>
+                        <Space
+                            android:layout_width="7dp"
+                            android:layout_height="match_parent">
+                        </Space>
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="match_parent"
+                            android:gravity="center"
+                            android:fontFamily="@font/montserrat"
+                            android:text="Мужской"
+                            android:textSize="14sp"
+>
+
+                        </TextView>
+                    </LinearLayout>
+                    <Space
+                        android:layout_width="32dp"
+                        android:layout_height="match_parent">
+                    </Space>
+                    <LinearLayout
+                        android:layout_width="96dp"
+                        android:layout_height="match_parent"
+                        android:orientation="horizontal"
+                        android:gravity="start">
+
+                        <ImageView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:src="@drawable/ic_checkbox_base_1"
+                            android:layout_gravity="center_vertical">
+
+                        </ImageView>
+                        <Space
+                            android:layout_width="8dp"
+                            android:layout_height="match_parent">
+                        </Space>
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="match_parent"
+                            android:gravity="center"
+                            android:fontFamily="@font/montserrat"
+                            android:text="Женский"
+                            android:textSize="14sp"
+                            >
+                        </TextView>
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/start_enter_button"
+        android:layout_width="342dp"
+        android:layout_height="50dp"
+        android:layout_marginBottom="32dp"
+        android:background="@drawable/sh_enter_button_1"
+        android:gravity="center"
+        android:orientation="vertical"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="24dp"
+            android:layout_gravity="center"
+            android:fontFamily="@font/montserrat_medium"
+            android:text="Далее"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>
