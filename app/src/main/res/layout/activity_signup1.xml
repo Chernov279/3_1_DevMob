@@ -17,6 +17,7 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent">
         <LinearLayout
+            android:id="@+id/back"
             android:layout_width="match_parent"
             android:layout_height="30dp"
             android:orientation="horizontal"
@@ -86,24 +87,40 @@
                     android:background="@drawable/sh_registration_1"
                     >
 
-                    <TextView
+                    <EditText
+                        android:id="@+id/email_input"
                         android:layout_width="match_parent"
                         android:layout_height="match_parent"
                         android:fontFamily="@font/montserrat"
                         android:gravity="start|center"
                         android:lineHeight="24dp"
-                        android:text="Введите электронную почту"
+                        android:hint="Введите электронную почту"
                         android:textColor="#667085"
                         android:textSize="14sp"
                         android:paddingStart="14dp"
+                        android:inputType="textEmailAddress"
                         />
 
                 </LinearLayout>
             </LinearLayout>
-            <Space
-                android:layout_height="16dp"
+            <FrameLayout
                 android:layout_width="match_parent"
-                />
+                android:layout_height="wrap_content">
+                <Space
+                    android:layout_height="16dp"
+                    android:layout_width="match_parent"
+                    />
+                <TextView
+                    android:id="@+id/email_error"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="bottom"
+                    android:fontFamily="@font/montserrat"
+                    android:textColor="#FF3B30"
+                    android:textSize="11sp"
+                    android:visibility="invisible"
+                    android:text="Некорректный email" />
+            </FrameLayout>
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="68dp"
@@ -128,39 +145,50 @@
                     android:layout_height="44dp"
                     android:orientation="horizontal"
                     android:background="@drawable/sh_registration_1"
-                    >
+                    android:gravity="center_vertical">
 
-                    <TextView
-                        android:layout_width="wrap_content"
+                    <EditText
+                        android:id="@+id/password_input"
+                        android:layout_width="0dp"
                         android:layout_height="match_parent"
+                        android:layout_weight="1"
                         android:fontFamily="@font/montserrat"
-                        android:gravity="start|center"
-                        android:lineHeight="24dp"
-                        android:text="Введите пароль"
-                        android:textColor="#667085"
+                        android:gravity="start|center_vertical"
+                        android:hint="Введите пароль"
+                        android:textColor="#1A1A1A"
+                        android:textColorHint="#667085"
                         android:textSize="14sp"
                         android:paddingStart="14dp"
-                        />
-                    <LinearLayout
-                        android:layout_width="match_parent"
-                        android:layout_height="match_parent"
-                        android:orientation="horizontal"
-                        android:gravity="end|center"
-                        android:layout_marginEnd="14dp"
-                        >
-                    <ImageView
-                        android:layout_width="16dp"
-                        android:layout_height="16dp"
-                        android:src="@drawable/ic_eye_1">
+                        android:inputType="textPassword" />
 
-                    </ImageView>
-                    </LinearLayout>
+                    <ImageView
+                        android:id="@+id/password_toggle"
+                        android:layout_width="24dp"
+                        android:layout_height="24dp"
+                        android:layout_marginEnd="12dp"
+                        android:src="@drawable/ic_eye_1"
+                        android:clickable="true"
+                        android:focusable="true" />
                 </LinearLayout>
             </LinearLayout>
-            <Space
-                android:layout_height="16dp"
+            <FrameLayout
                 android:layout_width="match_parent"
-                />
+                android:layout_height="wrap_content">
+                <Space
+                    android:layout_height="16dp"
+                    android:layout_width="match_parent"
+                    />
+                <TextView
+                    android:id="@+id/password_error"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="bottom"
+                    android:fontFamily="@font/montserrat"
+                    android:textColor="#FF3B30"
+                    android:textSize="11sp"
+                    android:visibility="invisible"
+                    android:text="Слабый пароль" />
+            </FrameLayout>
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="68dp"
@@ -185,51 +213,64 @@
                     android:layout_height="44dp"
                     android:orientation="horizontal"
                     android:background="@drawable/sh_registration_1"
-                    >
+                    android:gravity="center_vertical">
 
-                    <TextView
-                        android:layout_width="wrap_content"
+                    <EditText
+                        android:id="@+id/password_reinput"
+                        android:layout_width="0dp"
                         android:layout_height="match_parent"
+                        android:layout_weight="1"
                         android:fontFamily="@font/montserrat"
-                        android:gravity="start|center"
-                        android:lineHeight="24dp"
-                        android:text="Введите пароль"
-                        android:textColor="#667085"
+                        android:gravity="start|center_vertical"
+                        android:hint="Введите пароль"
+                        android:textColor="#1A1A1A"
+                        android:textColorHint="#667085"
                         android:textSize="14sp"
                         android:paddingStart="14dp"
-                        />
-                    <LinearLayout
-                        android:layout_width="match_parent"
-                        android:layout_height="match_parent"
-                        android:orientation="horizontal"
-                        android:gravity="end|center"
-                        android:layout_marginEnd="14dp"
-                        >
-                        <ImageView
-                            android:layout_width="16dp"
-                            android:layout_height="16dp"
-                            android:src="@drawable/ic_eye_1">
+                        android:inputType="textPassword" />
 
-                        </ImageView>
-                    </LinearLayout>
+                    <ImageView
+                        android:id="@+id/password_retoggle"
+                        android:layout_width="24dp"
+                        android:layout_height="24dp"
+                        android:layout_marginEnd="12dp"
+                        android:src="@drawable/ic_eye_1"
+                        android:clickable="true"
+                        android:focusable="true" />
                 </LinearLayout>
             </LinearLayout>
         </LinearLayout>
-        <Space
-            android:layout_height="32dp"
+        <FrameLayout
             android:layout_width="match_parent"
-            />
+            android:layout_height="wrap_content">
+            <Space
+                android:layout_height="32dp"
+                android:layout_width="match_parent"
+                />
+            <TextView
+                android:id="@+id/repassword_error"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="bottom"
+                android:fontFamily="@font/montserrat"
+                android:textColor="#FF3B30"
+                android:textSize="11sp"
+                android:visibility="invisible"
+                android:text="Пароли не совпадают" />
+        </FrameLayout>
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="30dp"
             android:orientation="horizontal">
+
             <ImageView
+                android:id="@+id/agree_icon"
                 android:layout_width="20dp"
                 android:layout_height="20dp"
                 android:src="@drawable/ic_rectangle_1"
                 android:layout_gravity="start|center"
-                >
-            </ImageView>
+                android:clickable="true"
+                android:focusable="true"/>
 
             <TextView
                 android:layout_width="match_parent"

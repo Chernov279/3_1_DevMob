@@ -1,21 +1,20 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout
-    xmlns:android="http://schemas.android.com/apk/res/android"
-    android:layout_width="match_parent"
-    android:layout_height="match_parent"
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/login"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
     tools:context=".LoginActivity">
 
     <LinearLayout
         android:id="@+id/linearLayout"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginTop="90dp"
-        android:orientation="vertical"
         android:layout_marginLeft="24dp"
+        android:layout_marginTop="90dp"
         android:layout_marginRight="24dp"
+        android:orientation="vertical"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent">
@@ -23,9 +22,8 @@
         <LinearLayout
             android:layout_width="342dp"
             android:layout_height="64dp"
-            android:orientation="vertical"
             android:layout_gravity="center"
-            >
+            android:orientation="vertical">
 
 
             <TextView
@@ -33,160 +31,199 @@
                 android:layout_height="32dp"
                 android:fontFamily="@font/montserrat_semibold"
                 android:gravity="center"
+                android:lineHeight="32dp"
                 android:text="Войдите в аккаунт"
                 android:textColor="#1A1A1A"
-                android:textSize="24sp"
-                android:lineHeight="32dp" />
+                android:textSize="24sp" />
+
             <Space
-                android:layout_height="8dp"
                 android:layout_width="match_parent"
-                />
+                android:layout_height="8dp" />
+
             <TextView
                 android:layout_width="match_parent"
                 android:layout_height="match_parent"
                 android:fontFamily="@font/montserrat"
                 android:gravity="center"
+                android:lineHeight="24dp"
                 android:text="Пожалуйста, введите свои данные"
                 android:textColor="#667085"
-                android:textSize="14sp"
-                android:lineHeight="24dp" />
+                android:textSize="14sp" />
         </LinearLayout>
+
         <Space
-            android:layout_height="64dp"
             android:layout_width="match_parent"
-            />
+            android:layout_height="64dp" />
+
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="348dp"
             android:orientation="vertical">
+
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="196dp"
                 android:orientation="vertical">
+
                 <LinearLayout
                     android:layout_width="match_parent"
                     android:layout_height="152dp"
                     android:orientation="vertical">
+
                     <LinearLayout
                         android:layout_width="match_parent"
                         android:layout_height="68dp"
-                        android:orientation="vertical"
-                        >
+                        android:orientation="vertical">
+
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="20dp"
                             android:fontFamily="@font/montserrat"
                             android:gravity="start"
+                            android:lineHeight="20dp"
                             android:text="Электронная почта"
                             android:textColor="#404040"
-                            android:textSize="14sp"
-                            android:lineHeight="20dp"
-                            />
+                            android:textSize="14sp" />
+
                         <Space
-                            android:layout_height="4dp"
                             android:layout_width="match_parent"
-                            />
+                            android:layout_height="4dp" />
+
                         <LinearLayout
                             android:layout_width="match_parent"
                             android:layout_height="44dp"
-                            android:orientation="vertical"
                             android:background="@drawable/sh_registration_1"
-                            >
+                            android:orientation="vertical">
 
-                            <TextView
+                            <EditText
+                                android:id="@+id/email_input"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:fontFamily="@font/montserrat"
                                 android:gravity="start|center"
+                                android:hint="Введите электронную почту"
+                                android:inputType="textEmailAddress"
                                 android:lineHeight="24dp"
-                                android:text="Введите электронную почту"
-                                android:textColor="#667085"
-                                android:textSize="14sp"
                                 android:paddingStart="14dp"
-                                />
+                                android:textColor="#667085"
+                                android:textSize="14sp" />
+
 
                         </LinearLayout>
 
 
                     </LinearLayout>
-                    <Space
-                        android:layout_height="16dp"
+
+                    <FrameLayout
                         android:layout_width="match_parent"
-                        />
+                        android:layout_height="wrap_content">
+
+                        <Space
+                            android:layout_width="match_parent"
+                            android:layout_height="16dp" />
+
+                        <TextView
+                            android:id="@+id/email_error"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="bottom"
+                            android:fontFamily="@font/montserrat"
+                            android:text="Некорректный email"
+                            android:textColor="#FF3B30"
+                            android:textSize="11sp"
+                            android:visibility="invisible" />
+                    </FrameLayout>
+
                     <LinearLayout
                         android:layout_width="match_parent"
                         android:layout_height="68dp"
-                        android:orientation="vertical"
-                        >
+                        android:orientation="vertical">
+
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="20dp"
                             android:fontFamily="@font/montserrat"
                             android:gravity="start"
+                            android:lineHeight="20dp"
                             android:text="Пароль"
                             android:textColor="#404040"
-                            android:textSize="14sp"
-                            android:lineHeight="20dp"
-                            />
+                            android:textSize="14sp" />
+
                         <Space
-                            android:layout_height="4dp"
                             android:layout_width="match_parent"
-                            />
+                            android:layout_height="4dp" />
+
                         <LinearLayout
                             android:layout_width="match_parent"
                             android:layout_height="44dp"
-                            android:orientation="vertical"
                             android:background="@drawable/sh_registration_1"
-                            >
+                            android:gravity="center_vertical"
+                            android:orientation="horizontal">
 
-                            <TextView
-                                android:layout_width="match_parent"
+                            <EditText
+                                android:id="@+id/password_input"
+                                android:layout_width="0dp"
                                 android:layout_height="match_parent"
+                                android:layout_weight="1"
                                 android:fontFamily="@font/montserrat"
-                                android:gravity="start|center"
-                                android:lineHeight="24dp"
-                                android:text="Введите пароль"
-                                android:textColor="#667085"
-                                android:textSize="14sp"
+                                android:gravity="start|center_vertical"
+                                android:hint="Введите пароль"
+                                android:inputType="textPassword"
                                 android:paddingStart="14dp"
-                                />
+                                android:textColor="#1A1A1A"
+                                android:textColorHint="#667085"
+                                android:textSize="14sp" />
 
+                            <ImageView
+                                android:id="@+id/password_toggle"
+                                android:layout_width="24dp"
+                                android:layout_height="24dp"
+                                android:layout_marginEnd="12dp"
+                                android:clickable="true"
+                                android:focusable="true"
+                                android:src="@drawable/ic_eye_1" />
                         </LinearLayout>
 
 
                     </LinearLayout>
                 </LinearLayout>
+
                 <Space
-                    android:layout_height="24dp"
                     android:layout_width="match_parent"
-                    />
+                    android:layout_height="24dp" />
+
                 <TextView
+                    android:id="@+id/reset_password"
                     android:layout_width="match_parent"
                     android:layout_height="20dp"
                     android:fontFamily="@font/montserrat_medium"
                     android:gravity="center"
+                    android:lineHeight="20dp"
                     android:text="Забыли пароль?"
                     android:textColor="#2A1246"
-                    android:textSize="14sp"
-                    android:lineHeight="20dp" />
-                </LinearLayout>
+                    android:textSize="14sp" />
+            </LinearLayout>
+
             <Space
-                android:layout_height="32dp"
                 android:layout_width="match_parent"
-                />
+                android:layout_height="32dp" />
+
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="120dp"
                 android:orientation="vertical">
+
                 <LinearLayout
+                    android:id="@+id/login_button"
                     android:layout_width="match_parent"
                     android:layout_height="52dp"
                     android:background="@drawable/sh_enter_button_1"
-                    app:layout_constraintEnd_toEndOf="parent"
-                    android:orientation="vertical"
                     android:gravity="center"
-                    android:id="@+id/start_enter_button"
+                    android:orientation="vertical"
+                    app:layout_constraintEnd_toEndOf="parent"
+
                     >
+
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="24dp"
@@ -196,19 +233,20 @@
                         android:textColor="#FFFFFF"
                         android:textSize="16sp" />
                 </LinearLayout>
+
                 <Space
-                    android:layout_height="16dp"
                     android:layout_width="match_parent"
-                    />
+                    android:layout_height="16dp" />
+
                 <LinearLayout
+                    android:id="@+id/google_enter_button"
                     android:layout_width="match_parent"
                     android:layout_height="52dp"
                     android:background="@drawable/sh_registration_1"
-                    app:layout_constraintEnd_toEndOf="parent"
-                    android:orientation="horizontal"
                     android:gravity="center"
-                    android:id="@+id/google_enter_button"
-                    >
+                    android:orientation="horizontal"
+                    app:layout_constraintEnd_toEndOf="parent">
+
                     <ImageView
                         android:layout_width="20dp"
                         android:layout_height="20dp"
@@ -218,10 +256,11 @@
                         app:layout_constraintTop_toTopOf="parent">
 
                     </ImageView>
+
                     <Space
-                        android:layout_height="match_parent"
                         android:layout_width="12dp"
-                        />
+                        android:layout_height="match_parent" />
+
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
@@ -232,24 +271,26 @@
                         android:textSize="14sp" />
                 </LinearLayout>
             </LinearLayout>
+
             <Space
-                android:layout_height="64dp"
                 android:layout_width="match_parent"
-                />
+                android:layout_height="64dp" />
         </LinearLayout>
+
         <Space
-            android:layout_height="64dp"
             android:layout_width="match_parent"
-            />
+            android:layout_height="64dp" />
+
         <TextView
+            android:id="@+id/registration"
             android:layout_width="match_parent"
             android:layout_height="20dp"
             android:fontFamily="@font/montserrat_medium"
             android:gravity="center"
+            android:lineHeight="20dp"
             android:text="Зарегистрироваться"
             android:textColor="#2A1246"
-            android:textSize="14sp"
-            android:lineHeight="20dp" />
+            android:textSize="14sp" />
 
     </LinearLayout>
 </androidx.constraintlayout.widget.ConstraintLayout>

@@ -22,13 +22,16 @@
             android:orientation="horizontal"
             >
             <ImageView
+                android:id="@+id/back"
                 android:layout_width="24dp"
                 android:layout_height="24dp"
                 android:src="@drawable/ic_chevron_left"
                 app:layout_constraintEnd_toEndOf="parent"
                 app:layout_constraintStart_toStartOf="parent"
                 app:layout_constraintTop_toTopOf="parent"
-                android:layout_gravity="start|center">
+                android:layout_gravity="start|center"
+                android:clickable="true"
+                android:focusable="true">
             </ImageView>
 
             <TextView
@@ -76,24 +79,38 @@
                     android:background="@drawable/sh_registration_1"
                     >
 
-                    <TextView
+                    <EditText
+                        android:id="@+id/surname_input"
                         android:layout_width="match_parent"
                         android:layout_height="match_parent"
                         android:fontFamily="@font/montserrat"
-                        android:gravity="start|center"
-                        android:lineHeight="24dp"
-                        android:text="Введите фамилию"
-                        android:textColor="#667085"
+                        android:gravity="start|center_vertical"
+                        android:hint="Введите фамилию"
+                        android:textColor="#1A1A1A"
+                        android:textColorHint="#667085"
                         android:textSize="14sp"
                         android:paddingStart="14dp"
-                        />
+                        android:inputType="textPersonName" />
 
                 </LinearLayout>
             </LinearLayout>
+            <FrameLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content">
+            <TextView
+                android:id="@+id/error_surname"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="фамилия не может быть пустой"
+                android:textColor="#FF3B30"
+                android:textSize="12sp"
+                android:visibility="invisible"
+                android:paddingStart="4dp"/>
             <Space
                 android:layout_height="16dp"
                 android:layout_width="match_parent"
                 />
+            </FrameLayout>
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="68dp"
@@ -120,23 +137,37 @@
                     android:background="@drawable/sh_registration_1"
                     >
 
-                    <TextView
-                        android:layout_width="wrap_content"
+                    <EditText
+                        android:id="@+id/name_input"
+                        android:layout_width="match_parent"
                         android:layout_height="match_parent"
                         android:fontFamily="@font/montserrat"
-                        android:gravity="start|center"
-                        android:lineHeight="24dp"
-                        android:text="Введите имя"
-                        android:textColor="#667085"
+                        android:gravity="start|center_vertical"
+                        android:hint="Введите имя"
+                        android:textColor="#1A1A1A"
+                        android:textColorHint="#667085"
                         android:textSize="14sp"
                         android:paddingStart="14dp"
-                        />
+                        android:inputType="textPersonName" />
                 </LinearLayout>
             </LinearLayout>
+            <FrameLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content">
+            <TextView
+                android:id="@+id/error_name"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="имя не может быть пустым"
+                android:textColor="#FF3B30"
+                android:textSize="12sp"
+                android:visibility="invisible"
+                android:paddingStart="4dp"/>
             <Space
                 android:layout_height="16dp"
                 android:layout_width="match_parent"
                 />
+            </FrameLayout>
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="68dp"
@@ -163,17 +194,18 @@
                     android:background="@drawable/sh_registration_1"
                     >
 
-                    <TextView
-                        android:layout_width="wrap_content"
+                    <EditText
+                        android:id="@+id/patronymic_input"
+                        android:layout_width="match_parent"
                         android:layout_height="match_parent"
                         android:fontFamily="@font/montserrat"
-                        android:gravity="start|center"
-                        android:lineHeight="24dp"
-                        android:text="Введите отчество"
-                        android:textColor="#667085"
+                        android:gravity="start|center_vertical"
+                        android:hint="Введите отчество"
+                        android:textColor="#1A1A1A"
+                        android:textColorHint="#667085"
                         android:textSize="14sp"
                         android:paddingStart="14dp"
-                        />
+                        android:inputType="textPersonName" />
                 </LinearLayout>
 
             </LinearLayout>
@@ -217,23 +249,38 @@
 
                     </ImageView>
 
-                    <TextView
+                    <EditText
+                        android:id="@+id/birth_date_input"
                         android:layout_width="wrap_content"
                         android:layout_height="match_parent"
                         android:fontFamily="@font/montserrat"
                         android:gravity="start|center"
                         android:lineHeight="24dp"
                         android:paddingStart="8dp"
-                        android:text="DD/MM/YYYY"
+                        android:hint="DD/MM/YYYY"
                         android:textColor="#667085"
-                        android:textSize="14sp" />
+                        android:textSize="14sp"
+                        android:inputType="textPersonName" />
+                    />
                 </LinearLayout>
             </LinearLayout>
-            <Space
-                android:layout_width="match_parent"
-                android:layout_height="16dp">
-
-            </Space>
+            <FrameLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content">
+                <TextView
+                    android:id="@+id/error_birthday"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Введите дату рождения"
+                    android:textColor="#FF3B30"
+                    android:textSize="12sp"
+                    android:visibility="invisible"
+                    android:paddingStart="4dp"/>
+                <Space
+                    android:layout_height="16dp"
+                    android:layout_width="match_parent"
+                    />
+            </FrameLayout>
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="48dp"
@@ -266,12 +313,13 @@
                         android:gravity="start">
 
                         <ImageView
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
+                            android:id="@+id/male_icon"
+                            android:layout_width="20dp"
+                            android:layout_height="20dp"
                             android:src="@drawable/ic_checkbox_base_1"
-                            android:layout_gravity="center_vertical">
-
-                        </ImageView>
+                            android:layout_gravity="center_vertical"
+                            android:clickable="true"
+                            android:focusable="true" />
                         <Space
                             android:layout_width="7dp"
                             android:layout_height="match_parent">
@@ -298,12 +346,13 @@
                         android:gravity="start">
 
                         <ImageView
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
+                            android:id="@+id/female_icon"
+                            android:layout_width="20dp"
+                            android:layout_height="20dp"
                             android:src="@drawable/ic_checkbox_base_1"
-                            android:layout_gravity="center_vertical">
-
-                        </ImageView>
+                            android:layout_gravity="center_vertical"
+                            android:clickable="true"
+                            android:focusable="true" />
                         <Space
                             android:layout_width="8dp"
                             android:layout_height="match_parent">

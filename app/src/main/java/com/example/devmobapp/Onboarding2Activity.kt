@@ -23,5 +23,10 @@ class Onboarding2Activity : AppCompatActivity() {
             val intent = Intent(this, Onboarding3Activity::class.java)
             startActivity(intent)
         }
+        val skipButton = findViewById<LinearLayout>(R.id.skip)
+        skipButton.setOnClickListener {
+            val intent = Intent(this, StartingActivity::class.java)
+            startActivity(intent)
+        }
     }
 }

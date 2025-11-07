@@ -16,11 +16,6 @@ class NoConnectionActivity : AppCompatActivity() {
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom)
             insets
         }
-//        val enterButton = findViewById<LinearLayout>(R.id.start_enter_button)
-//        enterButton.setOnClickListener{
-//            intent = Intent(this, AuthActivity::class.java)
-//            startActivity(intent)
-//        }
 
     }
 }

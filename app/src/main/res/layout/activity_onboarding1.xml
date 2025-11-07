@@ -20,6 +20,7 @@
         app:layout_constraintTop_toTopOf="parent">
 
         <LinearLayout
+            android:id="@+id/skip"
             android:layout_width="105dp"
             android:layout_height="match_parent"
             android:gravity="center">

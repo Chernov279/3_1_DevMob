@@ -20,7 +20,15 @@ class Onboarding1Activity : AppCompatActivity() {
         }
         val nextButton = findViewById<LinearLayout>(R.id.start_enter_button)
         nextButton.setOnClickListener {
+            PrefsManager.setOnboardingShown(this, true)
             val intent = Intent(this, Onboarding2Activity::class.java)
+            startActivity(intent)
+        }
+
+        val skipButton = findViewById<LinearLayout>(R.id.skip)
+        skipButton.setOnClickListener {
+            PrefsManager.setOnboardingShown(this, true)
+            val intent = Intent(this, StartingActivity::class.java)
             startActivity(intent)
         }
     }

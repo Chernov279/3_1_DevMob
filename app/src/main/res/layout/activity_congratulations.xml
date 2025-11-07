@@ -72,7 +72,7 @@
         </LinearLayout>
     </LinearLayout>
     <LinearLayout
-        android:id="@+id/start_enter_button"
+        android:id="@+id/next"
         android:layout_width="342dp"
         android:layout_height="50dp"
         android:layout_marginBottom="32dp"

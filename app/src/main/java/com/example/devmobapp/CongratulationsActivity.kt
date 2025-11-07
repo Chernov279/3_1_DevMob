@@ -1,6 +1,8 @@
 package com.example.devmobapp
 
+import android.content.Intent
 import android.os.Bundle
+import android.widget.LinearLayout
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
@@ -16,11 +18,12 @@ class CongratulationsActivity : AppCompatActivity() {
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom)
             insets
         }
-//        val enterButton = findViewById<LinearLayout>(R.id.start_enter_button)
-//        enterButton.setOnClickListener{
-//            intent = Intent(this, AuthActivity::class.java)
-//            startActivity(intent)
-//        }
+        val nextButton = findViewById<LinearLayout>(R.id.next)
+
+        nextButton.setOnClickListener {
+            val intent = Intent(this, StartingActivity::class.java)
+            startActivity(intent)
+        }
 
     }
 }

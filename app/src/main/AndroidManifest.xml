@@ -13,14 +13,14 @@
         android:theme="@style/Theme.DevMobApp">
 
         <activity
-            android:name=".StartingActivity"
+            android:name=".SplashActivity"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
-
+        <activity android:name=".StartingActivity" />
         <activity android:name=".LoginActivity" />
         <activity android:name=".Onboarding1Activity" />
         <activity android:name=".Onboarding2Activity" />
